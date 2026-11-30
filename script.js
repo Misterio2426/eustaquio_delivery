@@ -111,3 +111,5 @@ if (checkoutBtn) {
 
 renderProducts();
 renderCart();
+console.log('Total de pedidos activos:', pedidos.length);
+console.log('Total de entregas completadas:', entregas.length);
